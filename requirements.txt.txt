@@ -1,0 +1,1 @@
+Python 3.8, Git 2.30, Sublime Text 4.

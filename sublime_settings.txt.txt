@@ -1,0 +1,1 @@
+Theme: Monokai. Font_size: 12. Tab_size: 4.
